@@ -98,7 +98,7 @@ The project evaluates three different classification algorithms:
 └── requirements.txt         # Python dependencies
 ```
 
-## Methodology
+## ⚙️ Methodology
 
 1. **Data Loading & Exploration**
    - Load SMS datasets
@@ -123,37 +123,17 @@ The project evaluates three different classification algorithms:
    - Evaluate using accuracy, precision, recall, F1-score
    - Generate confusion matrices for visual analysis
 
-## Key Insights
+## 🔑 Key Insights
 
 - **Naive Bayes** emerges as the best model with 91% accuracy and the lowest false positive rate
 - **SMOTE** effectively addresses class imbalance in the training data
 - **Text preprocessing** (lemmatization and stopword removal) improves model performance
 - **False positives** are particularly important in spam detection to avoid blocking legitimate messages
 
-## Future Improvements
+## 🌱 Future Improvements
 
 - Experiment with deep learning models (LSTM, BERT)
 - Implement ensemble methods
 - Add more sophisticated text preprocessing techniques
 - Explore different feature extraction methods (Word2Vec, FastText)
 - Implement real-time classification API
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-For questions or suggestions, please open an issue or contact [your-email@example.com]
-
----
-
-**Note**: This classifier is designed for educational and research purposes. For production use, consider additional validation and testing with diverse datasets.
